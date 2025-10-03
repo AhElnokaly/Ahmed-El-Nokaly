@@ -1,4 +1,4 @@
-# 👋 مرحبًا — أنا **Ahmed El-Nokaly**
+#  **Ahmed El-Nokaly**
 
 **Dairy Quality Control | Data Analyst**  
 أقوم بتبسيط البيانات وتحويلها إلى **مرئيات (visuals)** تساعد في اتخاذ قرارات دقيقة وسريعة.  
